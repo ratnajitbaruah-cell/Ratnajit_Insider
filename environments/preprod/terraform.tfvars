@@ -6,11 +6,13 @@ rgs = {
   rg2 = {
     name     = "rg-chor-dev-2"
     location = "centralindia"
-}
-rg3 = {
+  }
+  rg3 = {
     name     = "rg-paglu-dev-2"
     location = "centralindia"
+  }
 }
+
 vnets = {
   vnet1 = {
     name                = "vnet-chor-dev"
@@ -144,8 +146,6 @@ vms = {
     admin_username  = "devopsadmin"
     key_vault_name  = "kv-chor-dev-123"
     secret_name     = "admin-password"
-    image_publisher = "Canonical"
-    image_publisher = "Canonical"
     image_publisher = "Canonical"
     image_offer     = "0001-com-ubuntu-server-jammy"
     image_sku       = "22_04-lts"
